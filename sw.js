@@ -1,6 +1,6 @@
 // Offline support: the whole app is precached and served from the cache.
 // Bump VERSION whenever any file below changes, so installed apps pick up the update.
-const VERSION = '1.0.2-web.1';
+const VERSION = '1.0.3-web.1';
 const PREFIX = 'shiftclock-web-';
 const CACHE = PREFIX + VERSION;
 

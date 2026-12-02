@@ -35,6 +35,7 @@ export function monthCsv(shifts, typesById, lang, summary) {
     rows.push([t('health', lang), fixed(-summary.health)]);
     rows.push([t('incomeTax', lang), fixed(-summary.incomeTax)]);
     summary.deductionLines.forEach((l) => rows.push([l.deduction.name, fixed(-l.amount)]));
+    if (summary.deductionLines.length) rows.push([t('csvDeductionsTotal', lang), fixed(-summary.deductionsTotal)]);
     rows.push([t('estNet', lang), fixed(summary.net)]);
   }
   // Numbers (including negative ones) are written as-is; only text cells go through the formula guard.

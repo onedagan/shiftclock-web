@@ -1,7 +1,7 @@
 // App state and the operations on it (ShiftRepository / MainViewModel equivalents).
 import { DEFAULT_SETTINGS } from './calc.js';
 
-export const APP_VERSION = { versionName: '1.0.2', versionCode: 3 };
+export const APP_VERSION = { versionName: '1.0.3', versionCode: 4 };
 
 const type = (id, builtInKey, emoji, color, defaultStart, defaultEnd, extraPercent, isPaidLeave, sortOrder) => ({
   id, name: '', builtInKey, emoji, color, defaultStart, defaultEnd, extraPercent, isPaidLeave,
