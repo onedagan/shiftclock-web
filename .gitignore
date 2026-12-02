@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.claude/
+
+# Personal data exports and signing material never belong in this public site
+ShiftClock_backup_*.json
+*.csv
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.properties
